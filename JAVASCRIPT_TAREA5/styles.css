@@ -1,0 +1,46 @@
+body {
+    margin: 40px;
+    background-color: rgb(148, 202, 237);
+    font-family: Arial, sans-serif;
+    justify-content: center;
+}
+
+h1{
+    font-size:50px;
+    text-align: center;
+}
+
+.search-container{
+    text-align: center;
+    padding: 20px;
+}
+
+#city-select{
+    width: 300px;
+    padding: 5px 10px;
+    margin-right: 5px;
+    border-radius: 5px;
+}
+
+#get-weather-btn{
+    border-radius: 5px;
+    width: 100px;
+    padding: 7px 10px;
+    border: 1px solid rgb(135, 137, 137) ;
+    cursor: pointer;
+}
+#get-weather-btn:hover{
+    background-color: rgb(96, 176, 230);
+}
+
+#weather-container{
+    display: flex;
+    margin: 60px;
+    background-color: rgb(156, 251, 242);
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px
+    ;
+}
